@@ -1,4 +1,4 @@
-# SDI4313 Homework 3 - Python and Notebooks
+# SDI4313 Homework 4 - Pandas Fundamentals
 ## University of Oklahoma
 
 This repository contains the files for the instruction and assignment for _Lesson 4: Pandas Fundamentals_.
